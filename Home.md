@@ -3,7 +3,7 @@
   <h1>HoliCast</h1>
   <p><strong>Forecast the dates that move.</strong></p>
   <p>Calendar-aware forecasting research for moving holidays and uncertain dates.</p>
-  <p><a href="https://github.com/ahmershahdev/holicast">Repository</a> · <a href="https://holicast.ahmershah.dev/">Documentation</a> · <a href="Getting-Started">Getting started</a> ? <a href="https://github.com/ahmershahdev/holicast/releases/tag/v0.1.0">v0.1.0 preview</a></p>
+  <p><a href="https://github.com/ahmershahdev/holicast">Repository</a> · <a href="https://holicast.ahmershah.dev/">Documentation</a> · <a href="Getting-Started">Getting started</a> · <a href="https://github.com/ahmershahdev/holicast/releases/tag/v0.1.0">v0.1.0 preview</a></p>
 </div>
 
 ## Screenshots
@@ -36,6 +36,10 @@
 HoliCast adds reusable, sktime-compatible holiday features to existing forecasting models. Ramadan changes demand over a month, Eid can shift with local moon sightings, and market holidays can close an exchange for several consecutive days. Forecasting around these events requires features for periods and the information available at each forecast origin.
 
 This open-source research project supports the European Summer of Code portfolio. It includes point-in-time calendar observations, stable feature columns, uncertainty scenarios and reproducible evaluation. The library is in development preview and can be installed from source.
+
+## Portfolio
+
+[Project page](https://ahmershah.dev/projects/holicast) · [Narrated walkthrough (1:16)](https://ahmershah.dev/projects/holicast/walkthrough-720.mp4) · [Case study](https://ahmershah.dev/blogs/holicast-case-study-calendar-aware-forecasting) · [Technical article](https://ahmershah.dev/blogs/a-holiday-date-is-not-enough-for-a-forecast)
 
 ## Features
 
