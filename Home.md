@@ -4,8 +4,20 @@
   <p><strong>Forecast the dates that move.</strong></p>
   <p>Calendar-aware forecasting research for moving holidays and uncertain dates.</p>
   <p><a href="https://github.com/ahmershahdev/holicast">Repository</a> · <a href="https://holicast.ahmershah.dev/">Documentation</a> · <a href="Getting-Started">Getting started</a></p>
-  <img src="https://raw.githubusercontent.com/ahmershahdev/holicast/main/docs/assets/desktop-preview.png" width="820" alt="HoliCast documentation homepage">
 </div>
+
+## Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/ahmershahdev/holicast/main/docs/assets/desktop-preview.png" alt="Desktop documentation homepage" width="420"><br><strong>Desktop</strong></td>
+    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/ahmershahdev/holicast/main/docs/assets/mobile-preview.png" alt="Mobile documentation homepage" width="150"><br><strong>Mobile</strong></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/ahmershahdev/holicast/main/docs/assets/404-preview.png" alt="Custom page not found screen" width="420"><br><strong>404 recovery</strong></td>
+    <td align="center" width="50%"><img src="https://raw.githubusercontent.com/ahmershahdev/holicast/main/docs/assets/offline-preview.png" alt="Offline connection recovery screen" width="420"><br><strong>Offline recovery</strong></td>
+  </tr>
+</table>
 
 ## Project handbook
 
