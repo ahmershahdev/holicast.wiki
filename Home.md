@@ -37,6 +37,12 @@ HoliCast adds reusable, sktime-compatible holiday features to existing forecasti
 
 This open-source research project supports the European Summer of Code portfolio. It includes point-in-time calendar observations, stable feature columns, uncertainty scenarios and reproducible evaluation. The library is in development preview and can be installed from source.
 
+## Source mirrors
+
+[GitLab](https://gitlab.com/ahmershahdev/holicast) · [Bitbucket](https://bitbucket.org/ahmershahdev/holicast) · [Codeberg](https://codeberg.org/ahmershahdev/holicast)
+
+GitHub is the canonical source and release archive. The mirrors preserve the final source history and v0.1.0 tag.
+
 ## Portfolio
 
 [Project page](https://ahmershah.dev/projects/holicast) · [Narrated walkthrough (1:16)](https://ahmershah.dev/projects/holicast/walkthrough-720.mp4) · [Case study](https://ahmershah.dev/blogs/holicast-case-study-calendar-aware-forecasting) · [Technical article](https://ahmershah.dev/blogs/a-holiday-date-is-not-enough-for-a-forecast)
