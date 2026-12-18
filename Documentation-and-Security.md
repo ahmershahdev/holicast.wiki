@@ -27,3 +27,8 @@ flowchart TD
 ```
 
 The service worker caches the script-free fallback, logo and stylesheet. Normal pages remain network-first. Content-hashed assets are immutable, while stable resources are revalidated. The static site has no write endpoints or application database. [Security model](https://github.com/ahmershahdev/holicast/blob/main/docs/security.md).
+
+
+## Verification results
+
+The local 2026-12-18 audit passed five independent browser users, 45 canonical-page visits, 22 automated accessibility checks, 200 concurrent nonce-checked requests and 1,650 rate-limit probes. Keyboard focus for horizontally scrollable tables and code was corrected after the accessibility scan. Local compression and rate limiting are emulated from the delivery rules. DNS, production TLS, CDN compression and distributed rate-limit enforcement require a deployed site. [Security model](https://github.com/ahmershahdev/holicast/blob/main/docs/security.md).

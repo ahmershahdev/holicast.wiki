@@ -28,3 +28,8 @@ The protected main branch accepts squash-merged pull requests. CI tests supporte
 
 - [CI runs](https://github.com/ahmershahdev/holicast/actions/workflows/ci.yml)
 - [Publish workflow](https://github.com/ahmershahdev/holicast/blob/main/.github/workflows/publish.yml)
+
+
+## Five-user Docker audit
+
+Run `uv run python scripts/browser_audit.py` with Docker and Compose available. Five independent Playwright containers exercise the private HTTPS documentation deployment at 320, 390, 768, 1024 and 1440 pixels. The browser audit workflow runs for documentation and delivery changes. [Browser audit workflow](https://github.com/ahmershahdev/holicast/actions/workflows/browser-audit.yml).
