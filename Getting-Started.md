@@ -1,5 +1,13 @@
 ## Getting started
 
+Install the [v0.1.0 development preview](https://github.com/ahmershahdev/holicast/releases/tag/v0.1.0) from GitHub Releases.
+
+```bash
+python -m pip install https://github.com/ahmershahdev/holicast/releases/download/v0.1.0/holicast-0.1.0-py3-none-any.whl
+```
+
+For development, clone the repository and install the locked dependencies.
+
 ```bash
 git clone https://github.com/ahmershahdev/holicast.git
 cd holicast

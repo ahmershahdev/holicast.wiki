@@ -3,7 +3,7 @@
   <h1>HoliCast</h1>
   <p><strong>Forecast the dates that move.</strong></p>
   <p>Calendar-aware forecasting research for moving holidays and uncertain dates.</p>
-  <p><a href="https://github.com/ahmershahdev/holicast">Repository</a> · <a href="https://holicast.ahmershah.dev/">Documentation</a> · <a href="Getting-Started">Getting started</a></p>
+  <p><a href="https://github.com/ahmershahdev/holicast">Repository</a> · <a href="https://holicast.ahmershah.dev/">Documentation</a> · <a href="Getting-Started">Getting started</a> ? <a href="https://github.com/ahmershahdev/holicast/releases/tag/v0.1.0">v0.1.0 preview</a></p>
 </div>
 
 ## Screenshots
